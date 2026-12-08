@@ -1,34 +1,13 @@
+# Number Guessing Strategies
 
-# Проект 0. Угадай число
-## Оглавление
-Первая игра!
+A NumPy-based educational exercise comparing random guessing and binary search over integers from 1 to 100.
 
-[1. Описание проекта] (https://github.com/choco-chopic/sf_data_science/tree/main/project_0/README.md#Описание-проекта)
-[2. Какой кейс решаем?] (https://github.com/choco-chopic/sf_data_science/tree/main/project_0/README.md#Какой-кейс-решаем)
-[3. Краткая информация о данных] (https://github.com/choco-chopic/sf_data_science/tree/main/project_0/README.md#Краткая-информация-о-данных)
-[4. Этапы работы над проектом] (https://github.com/choco-chopic/sf_data_science/tree/main/project_0/README.md#Этапы-работы-над-проектом)
-[5. Результаты] (https://github.com/choco-chopic/sf_data_science/tree/main/project_0/README.md#Результаты)
-[6. Выводы] (https://github.com/choco-chopic/sf_data_science/tree/main/project_0/README.md#Выводы)
+## Implementation
 
-### Описание проекта
-Игра в которой вам необходимо оперделить загаданное компьютером число за минимальное количество попток.
+`game_v2.py` defines `random_predict`, `game_core_v3` and `score_game`. The scoring function generates 1,000 targets with a fixed seed and reports an integer mean. Binary search halves the candidate interval after each unsuccessful guess.
 
-### Какой кейс решаем?
-Необходимо написать программу, угадывающую число за минимальное количество попыток.
+## Run
 
-**Условия соренования**
-- Компьютер загадыват число, нужно напсать программу, которая угадает его
-- Алгоритм учитывает информацию о том больше или меньше полученное число
+From the repository root, install NumPy and execute `python project_0/game_v2.py` for the random baseline. Open `game.ipynb` to explore the exercise interactively.
 
-### Краткая информация о данных
-В услових задания даны значения масимального и минимального числа, которое может быть загаданно (100 и 1).  
-### Этапы работы над проектом
-1. Реализовать алгоритм наиболее эффективно решающий задачу.
-2. Оформить код согласно стандарту PEP8.
-3. Зафиксировать версии библиотек.
-### Результаты
-В результате выполненной работы, бфл реализован алгоритм бинарного поиска который, решает задачу в среднем за 4-е попытки.
-### Выводы
-Алгоритм показал высокую эффективность для решения задачи угадывания числа.
-Благодаря поэтапному делению диапазона пополам, программа в среднем угадывает число за 4 попытки, что подтверждает логарифмическую сложность метода (O(log₂N)).
-Алгоритм стабилен, прост в реализации и подходит для автоматических систем тестирования или соревновательных заданий.
+The binary-search counter excludes the final successful comparison, unlike the random baseline. Adjust the metric before making a direct quantitative comparison. No benchmark was rerun for this documentation update.
